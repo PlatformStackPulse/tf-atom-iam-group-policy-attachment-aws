@@ -25,7 +25,7 @@ Terraform atom that attaches an existing managed IAM policy to an existing IAM g
 
 ```hcl
 module "readonly_attachment" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-group-policy-attachment-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-group-policy-attachment-aws.git?ref=v1.1.0"
 
   # tf-label identity
   namespace = "eg"
